@@ -484,11 +484,11 @@ BASE_DIR = Path(__file__).resolve().parent
 
 MODEL_PATHS = [
     BASE_DIR / "models" / "random_forest_clv.pkl",
-    BASE_DIR / "notebooks" / "models" / "random_forest_clv.pkl",
+    BASE_DIR / "models" / "random_forest_clv.pkl",
 ]
 FEATURE_PATHS = [
     BASE_DIR / "models" / "clv_features.pkl",
-    BASE_DIR / "notebooks" / "models" / "clv_features.pkl",
+    BASE_DIR / "models" / "clv_features.pkl",
 ]
 
 EXPECTED_FEATURES = [
