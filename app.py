@@ -678,7 +678,7 @@ if page == "Overview":
 
     metrics = st.columns(4)
     with metrics[0]:
-        kpi_card("CUSTOMER PROFILES", "414,034", "Customer-level modelling records")
+        kpi_card("Invoices", "414,034", "Customer-level modelling records")
     with metrics[1]:
         kpi_card("MODEL FEATURES", "7", "RFM and purchase behaviour")
     with metrics[2]:
