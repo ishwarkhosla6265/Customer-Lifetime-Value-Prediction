@@ -680,7 +680,7 @@ if page == "Overview":
     with metrics[0]:
         kpi_card("CUSTOMER PROFILES", "414,034", "Customer-level modelling records")
     with metrics[1]:
-        kpi_card("MODEL FEATURES", "9", "RFM and purchase behaviour")
+        kpi_card("MODEL FEATURES", "7", "RFM and purchase behaviour")
     with metrics[2]:
         kpi_card("ALGORITHMS TESTED", "3", "Regression models compared")
     with metrics[3]:
